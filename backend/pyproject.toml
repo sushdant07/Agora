@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agora"
+version = "0.1.0"
+description = "An agent-based stock market simulator with a real order book"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Sushruth Dantuluri" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agora"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
